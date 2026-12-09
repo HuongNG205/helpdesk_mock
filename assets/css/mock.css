@@ -1,0 +1,16 @@
+/* Chỉ dùng cho bản mock: nút chuyển vai trò "Demo" và vài tiện ích trình diễn */
+.demo-switch {
+    position: fixed; right: 16px; bottom: 16px; z-index: 90; display: inline-flex; align-items: center; gap: 4px;
+    padding: 4px; border-radius: 999px; background: #fff; border: 1px solid var(--border);
+    box-shadow: var(--shadow-md); font-size: 13px;
+}
+.demo-switch-label { padding: 0 10px 0 12px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-subtle); }
+.demo-switch button {
+    height: 30px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent;
+    color: var(--text-muted); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.demo-switch button:hover { background: var(--surface-2); color: var(--text); }
+.demo-switch button.is-on { background: var(--brand-900); color: #fff; }
+@media (max-width: 900px) { .demo-switch { right: 8px; bottom: 8px; transform: scale(.9); transform-origin: right bottom; } }
+.status-cell { position: relative; display: inline-block; }
+.auth-demo-btns { display: flex; flex-wrap: wrap; gap: 8px; }
